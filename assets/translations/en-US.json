@@ -1,0 +1,1460 @@
+
+
+{
+
+  "show": "Show",
+
+  "sale": "Sale",
+  "assigned": "Assigned",
+  "sent": "Sent",
+  "to_approve": "To Approve",
+
+
+
+  "welcome_back": "Welcome Back!",
+  "dashboard": "Dashboard",
+  "check_in": "Check-In",
+  "home": "Home",
+  "services": "Services",
+  "near": "Nearby",
+  "picking_to_deliver": "Picking To Deliver",
+  "employee_movement_map": "Employee Map",
+  "reports": "Reports",
+  "supervisor_stat": "Supervisor Report",
+  "supervisor_stat_map": "Supervisor Report(Map)",
+  "emp_stat": "Salesperson Report",
+  "emp_stat_line": "Salesperson Report(Detailed)",
+
+  "inventory": "Inventory",
+  "logout": "Logout",
+  "exit_app": "Exit App",
+
+  "employee_name": "Employee Name",
+  "employee_id": "Employee ID",
+  "company": "Company",
+  "company_vat": "Company VAT",
+  "warehouse_id": "Warehouse ID",
+  "stock_usage": "Stock Usage",
+  "stock_value": "Stock Value",
+  "stock_value_limit": "Stock Value Limit",
+  "current_stock_value": "Current Stock Value",
+  "cash_in_hand": "Cash In Hand",
+  "my_info": "My Info",
+
+
+
+
+
+
+
+
+
+
+  "inventory_management": "Inventory Management",
+  "refill_requests": "Refill Requests",
+  "submit_and_track_refills": "Submit and track van refills",
+  "unload_requests": "Unload Requests",
+  "unload_inventory": "Unload excess inventory",
+  "monitor_stock": "Monitor and adjust stock",
+  "supervisor_view": "Supervisor View",
+  "monitor_refill_approvals": "Monitor refill approvals",
+  "admin_view": "Admin View",
+  "inventory_admin_controls": "Inventory admin controls",
+
+
+
+
+
+  "overdue_invoices_exist": "❌ Overdue Invoices Exist",
+  "max_unpaid_invoices_exceeded": "⚠️ Max Unpaid Invoices Exceeded",
+  "credit_limit_exceeded": "❌ Credit Limit Exceeded",
+  "low_credit_remaining": "⚠️ Low Credit Remaining",
+  "credit_good_standing": "✅ Credit is in Good Standing",
+  "refreshing": "Refreshing...",
+  "refresh_credit_info": "Refresh Credit Info",
+  "credit_info_refreshed": "🔄 Credit info refreshed",
+  "max_allowed_unpaid_due_invoices": "Max Allowed Unpaid Due Invoices",
+  "unpaid_invoices": "Unpaid Invoices",
+  "due": "Due",
+  "non_due": "Non-Due",
+  "remaining_credit": "Remaining Credit",
+  "used": "Used",
+  "refresh_totals": "Refresh Totals",
+
+
+
+
+
+
+
+
+
+
+
+
+  "visits": "Visits",
+  "route": "Route",
+  "pending_visits": "Pending Visits",
+  "open_location": "Open Location",
+  "distance": "Distance",
+  "start_visit": "Start Visit",
+  "end_visit": "End Visit",
+  "visit_started": "Visit started",
+  "visit_ended": "Visit ended",
+  "action_not_allowed": "Action not allowed",
+  "cannot_start_visit": "Cannot start visit",
+  "failed_to_load_data": "Failed to load data",
+  "could_not_open_map": "Could not open the map",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "visit_title": "📍Visit",
+  "missing_photos": "Missing Photos",
+  "must_attach_photo": "You must attach at least one photo to end the visit.",
+  "ok": "OK",
+  "is_closed": "Is Closed?",
+  "agent_notes": "Agent Notes",
+  "select_failure_reason": "Select Failure Reason *",
+  "failed_to_load_reasons": "Failed to load reasons",
+  "cancel": "Cancel",
+  "confirm_end": "Confirm End",
+  "please_select_reason": "⚠️ Please select a failure reason",
+
+  "error": "Error",
+
+  "end_visit_action": "End Visit",
+  "transactions": "Transactions",
+  "all_sales": "All Sales",
+  "new_order": "New Order",
+  "location": "Location",
+  "photos": "Photos",
+  "payments": "Payments",
+  "add": "Add",
+  "add_new": "Add New",
+  "contact_customer": "🔽 Contact Customer",
+  "contact": "🔽 Contact",
+  "address": "Address",
+
+  "hide_contact_options": "🔼 Hide Contact Options",
+  "call_phone": "Call Phone",
+  "whatsapp": "WhatsApp",
+  "call_mobile": "Call Mobile",
+  "customer_info": "🧾 Customer Info",
+  "allow_change_gps": "Allow Change GPS",
+  "update_to_my_location": "Update to My Current Location",
+  "total_debit": "Total Debit",
+  "favorite_summary": "Favorite Summary",
+  "vat": "VAT",
+  "total_sales": "Total Sales",
+  "credit_limit": "Credit Limit",
+  "confirm_gps_update": "Confirm GPS Update",
+  "do_you_want_to_update_location": "Do you want to fetch your current location and update the customer location?",
+  "gps_disabled": "GPS is disabled.",
+  "could_not_initiate_call": "❌ Could not initiate call.",
+  "whatsapp_not_available": "❌ WhatsApp not available.",
+  "failed_to_refresh_visit": "❌ Failed to refresh visit data",
+  "duration": "⏱️ Duration",
+  "cannot_create_due": "❌ Cannot create new order: There are unpaid overdue invoices! : " ,
+  "cannot_create_credit_exceeded": "❌ Cannot create new order: Credit limit exceeded!",
+  "cannot_create_max_invoices": "❌ Cannot create new order: Number of unpaid invoices exceeded the allowed limit!",
+  "allow_skip_once": "Allow Skip validation once!",
+  "customer_updated": "✅ Customer updated.",
+  "customer_update_failed": "Customer update failed",
+  "refresh_failed": "Refresh Totals failed",
+  "mins": "Minutes",
+  "failed": "❌ Failed",
+
+  "yes": "Yes",
+  "no": "No",
+
+
+
+
+
+
+
+  "nearest_customers": "Nearest Customers",
+  "sorted_by": "Sorted by",
+  "search_customers": "Search customers...",
+  "sort_by": "Sort by",
+  "nearest": "📍 Nearest",
+  "highest_sales": "💰 Highest Sales",
+  "most_visits": "🧭 Most Visits",
+  "highest_balance": "📉 Highest Balance",
+  "oldest_purchase": "📆 Oldest Purchase",
+  "call": "Call",
+  "navigate": "Navigate",
+  "top_items": "🧾 Top Items",
+  "balance": "📉 Balance",
+  "last_purchase": "🕓 Last Purchase",
+  "first_purchase": "📅 First Purchase",
+  "success": "✅ Success",
+  "sales_from_visits": "🧾 Sales from Visits",
+  "payments_from_visits": "💵 Payments from Visits",
+  "payment_ratio": "⚖️ Payment Ratio",
+  "create_order": "Create Order",
+  "create_payment": "Create Payment",
+  "overdue_balance": "❌ Overdue Balance",
+  "no_recent_purchases": "⚠️ No Recent Purchases",
+  "active": "✅ Active",
+  "auto_refresh_settings": "Auto Refresh Settings",
+  "enable_auto_refresh": "Enable Auto Refresh",
+  "refresh_interval": "Refresh Interval (min)",
+  "apply": "Apply",
+  "error_loading_data": "Error loading data",
+
+
+
+
+
+
+
+
+
+
+  "refill_stock": "Refill Stock",
+  "select_product_to_add": "Select a product to add to request:",
+  "search_product": "Search Product",
+  "showing_in_stock": "Showing only products in stock",
+  "showing_all_products": "Showing all products",
+  "unit_price": "Unit Price",
+  "on_hand": "On-Hand",
+  "edit": "Edit",
+  "update": "Update",
+  "subtotal": "Subtotal",
+  "selected_products_summary": "Selected Products (Items: {items}, Quantity: {qty})",
+  "total_refill_value": "Total Refill Value: {value} SAR",
+  "submit": "Submit",
+  "refill_limit_exceeded": "Refill request value exceeds your available stock limit.\nAvailable: {available} SAR",
+  "request_created": "Request created: ID {id}",
+  "request_failed": "Failed to create request",
+  "total": "Total"  ,
+  "amount": "Amount",
+
+
+
+
+
+
+  "draft": "Draft",
+  "approved_by_supervisor": "Approved by Supervisor",
+  "approved_by_inventory": "Approved by Inventory",
+  "received_by_salesperson": "Received by Salesperson",
+  "filter_by_status": "Filter by status:",
+  "no_refill_requests_found": "No refill requests found.",
+  "warehouse": "Warehouse",
+  "state": "State",
+  "request_date": "Request Date",
+  "source_warehouse_id": "Source Warehouse",
+  "destination_warehouse_id": "Destination Warehouse",
+  "mark_as_received": "Mark as Received",
+  "approve": "Approve",
+  "edit_request": "Edit Request",
+  "delete_request": "Delete Request",
+  "request_deleted_successfully": "Request deleted successfully",
+  "failed_to_delete_request": "Failed to delete request",
+  "request_approved_successfully": "Request approved successfully",
+  "approval_failed": "Approval failed",
+  "error_during_approval": "Error during approval",
+  "request_marked_as_received": "Request marked as received",
+  "receiving_failed": "Receiving failed",
+  "error_during_receiving": "Error during receiving",
+  "new_refill_request": "New Refill Request",
+  "my_refill_requests": "My Refill Requests",
+  "supervisor_refill_requests": "Supervisor Refill Requests",
+
+
+  "qty": "Qty",
+  "pending": "Pending",
+  "in_progress": "In Preogress",
+  "In_progress": "جاري العمل",
+
+
+  "completed": "Completed",
+  "create_delivery": "Create Delivery",
+
+
+
+
+
+
+
+  "order_for": "Order for",
+  "all_products": "All Products",
+  "payment_term_colon": "Payment Term:",
+  "require_delivery": "Require Delivery",
+  "require_merchandising": "Require Merchandising",
+  "payment_term": "Payment Term",
+  "add_product": "Add Product",
+  "quantity_colon": "Quantity:",
+  "price_colon": "Price:",
+  "discount_colon": "Discount:",
+  "subtotal_colon": "Subtotal:",
+  "removed": "removed",
+  "vat_15_percent": "VAT",
+  "print_invoice": "Print Invoice",
+  "save_order": "Save Order",
+  "hide_details": "Hide Details",
+  "show_details": "Show Details",
+  "order_exceeds_credit_limit": "Order exceeds customer's credit limit!",
+  "quantity": "Quantity",
+  "customer_price": "Customer Price",
+  "subtotal_with_colon": "Subtotal :",
+  "check_my_price": "Check my price",
+  "order_created_success": "Sales Order Created Successfully id :",
+  "order_confirmed_invoice_id": "Sales Order confirmed. Invoice ID:",
+  "order_confirmed_no_invoice": "Sales Order confirmed, but no invoice was created",
+  "invoice": "Invoice",
+  "max_price": "Max Price",
+  "min_price": "Min Price",
+
+
+  "posted_successfully": "posted successfully",
+  "failed_to_post_invoice": "Failed to post invoice",
+  "unknown_error": "Unknown error",
+  "failed_to_fetch_price": "Failed to fetch price",
+  "failed_to_fetch_data": "Failed to fetch data",
+  "search": "Search",
+  "category": "Category",
+  "stock": "Stock",
+  "price": "Price",
+  "no_products_found": "No products found.",
+
+
+
+
+
+  "confirm_delivery": "Confirm Delivery",
+  "are_you_sure_confirm_delivery": "Are you sure you want to confirm delivery for",
+  "confirm": "Confirm",
+  "delivery_confirmed": "Delivery confirmed for",
+  "failed_to_confirm_delivery": "Failed to Confirm Delivery",
+  "error_with_colon": "Error:",
+  "search_pickings": "Search pickings...",
+  "no_pickings_found": "No pickings found",
+  "no_name": "No Name",
+  "unknown": "Unknown",
+  "sale_number": "Sale #",
+  "view_on_map": "View on Map",
+  "open_in_google_maps": "Open in Google Maps",
+  "customer_group": "Customer Group",
+  "unknown_group": "Unknown Group",
+  "no_move_lines": "No move lines",
+  "no_description": "No Description",
+  "product": "Product",
+  "order_details": "Order Details",
+  "name": "Name",
+  "id": "ID",
+
+
+
+  "company_name": "Company Name",
+  "continue": "Continue",
+  "test_server": "Test Server",
+  "company_required": "Company name is required.",
+  "company_not_found": "Company not found. Please try again.",
+  "company_does_not_exist": "Your company does not exist.",
+  "invalid_server_response": "Invalid response from server.",
+
+
+
+  "employee_login": "Employee Login",
+  "employee_login_with_company": "Employee Login - ",
+  "employee_barcode": "Employee Barcode",
+  "employee_pin": "Employee PIN",
+  "remember_me": "Remember Me",
+  "login": "Login",
+  "please_enter_barcode_and_pin": "Please enter both Barcode and PIN",
+
+
+  "search_employee": "Search Employee",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "this_month": "This Month",
+  "last_month": "Last Month",
+  "this_year": "This Year",
+  "last_year": "Last Year",
+  "successful": "Successful",
+  "sales": "Sales",
+  "journal": "Journal",
+  "debit": "Debit",
+  "visits_bar_chart": "Visits Bar Chart",
+  "visits_pie_chart": "Visits Pie Chart",
+  "visits_line_chart": "Visits Line Chart",
+  "journal_balance": "Journal Balance",
+
+  "current": "Current",
+  "max_limit": "Max Limit",
+  "customer_list": "Customers",
+
+
+
+  "my_customers": "My Customers",
+  "search_hint": "Search name, group, email or mobile",
+  "no_customers_found": "No customers found",
+  "group_with_colon": "Group:",
+  "email_with_colon": "Email:",
+  "mobile_with_colon": "Mobile:",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "group": "Group",
+  "email": "Email",
+  "mobile": "Mobile",
+  "street": "Street",
+  "street_2": "Street 2",
+  "zip": "ZIP",
+  "attachments": "Attachments",
+  "image_uploaded": "Image uploaded",
+  "upload_failed": "Upload failed",
+  "email_action": "Email",
+  "mobile_not_available": "Mobile number not available",
+  "email_not_available": "Email not available",
+  "not_provided": "Not provided",
+  "customer": "Customer",
+  "new_customer": "New Customer",
+  "save_customer": "Save Customer",
+  "required": "Required",
+  "target": "Target",
+  "location_not_available": "Location not available",
+
+  "not_allowed_to_create_customer": "You are not allowed to create a customer",
+
+
+
+
+
+
+
+
+
+  "employee_movement": "Employee Movement",
+  "latest_location_only": "Latest location only",
+  "day": "Day",
+  "hour": "Hour",
+  "minute": "Minute",
+  "reload_data": "Reload Data",
+  "employee": "Employee",
+  "date": "Date",
+  "time": "Time",
+  "speed": "Speed",
+  "latitude": "Latitude",
+  "longitude": "Longitude",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "unload_stock": "Unload Stock",
+  "select_products_to_unload": "Select products to unload:",
+  "showing_only_products_in_stock": "Showing only products in stock",
+  "delete": "Delete",
+  "items": "Items",
+  "total_unload_value": "Total Unload Value: {value} SAR",
+  "selected_for_unload_summary": "Selected for Unload (Items: {items}, Qty: {qty})",
+  "unnamed_product": "Unnamed Product",
+  "select_products": "Select Products",
+  "warehouse_id_missing": "Warehouse ID is missing",
+  "unload_request_created": "Unload request created: ID {id}",
+  "failed_to_create_unload_request": "Failed to create unload request",
+
+  "total_value": "Total Value",
+
+
+  "edit_refill_request": "Edit Refill Request",
+  "unnamed": "Unnamed",
+  "selected_product": "Selected Product",
+  "add_line": "Add Line",
+
+  "clear_filters": "Clear Filters",
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "days_since_last_purchase": "Days Since Last Purchase",
+  "days": "days",
+  "salesperson": "Salesperson",
+  "supervisor": "Supervisor",
+  "inventadmin": "Inventory Admin",
+  "last_visit_since": "Last visit since",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "supervisor_id_missing": "Supervisor ID is missing",
+  "request_deleted": "Request deleted",
+  "delete_failed": "Delete failed",
+  "supervisor_unload_requests": "Supervisor Unload Requests",
+  "my_unload_requests": "My Unload Requests",
+  "no_unload_requests": "No unload requests found.",
+  "new_unload_request": "New Unload Request",
+  "supervisor_id_not_set": "Supervisor ID is not set",
+  "error_fetching_requests": "Error fetching requests",
+  "refill": "Refill",
+  "unload": "Unload",
+
+
+
+
+
+  "on_hand_inventory": "On-Hand Inventory",
+  "no_inventory_data": "No inventory data available",
+  "sales_price": "Sales Price",
+  "total_inventory_value": "Total Inventory Value: {value}",
+  "error_fetching_inventory": "Error: {error}",
+
+
+  "confirm_exit": "Confirm Exit",
+  "are_you_sure_exit": "Are you sure you want to exit the app?",
+  "exit": "Exit",
+
+  "approval_request": "Approval Request",
+  "leave_request": "Leave Request",
+  "attendance_modification": "Attendance Modification",
+  "official_letter_request": "Official Letter Request",
+  "overtime_request": "Overtime Request",
+  "business_trip_request": "Business Trip Request",
+  "flight_booking_request": "Flight Booking Request",
+  "visa_request": "Visa Request",
+  "loan_request": "Loan Request",
+  "loan_update_request": "Loan Update Request",
+  "resign_request": "Resignation Request",
+  "approval": "Approval",
+
+  "new_approval_request": "New Approval Request",
+  "submit_approval": "Submit Approval",
+  "subject": "Subject",
+  "reason": "Reason",
+  "attach_file": "Attach File",
+  "no_file_selected": "No file selected",
+  "submit_request": "Submit Request",
+  "approval_created_successfully": "Approval request created successfully.",
+
+  "check_in_title": "Create Check-In",
+  "city": "City",
+  "location_name": "Location Name",
+  "fetching": "Fetching...",
+  "unknown_city": "Unknown City",
+  "location_disabled_msg": "Location services are disabled. Please enable them.",
+  "permission_denied_msg": "Location permissions are denied.",
+  "no_location_in_range": "No location within range",
+  "error_fetching_city": "Error fetching city",
+  "error_fetching_location": "Error fetching location",
+  "checkin_success_msg": "Check-in created successfully!",
+
+  "enable_gps_msg": "Please enable GPS to continue.",
+  "retry": "Retry",
+  "invalid_location_msg": "You must be within a known location range to check in.",
+  "more_details": "More Details",
+
+
+
+  "selected_category": "Selected Category",
+  "select_category": "Select Category",
+
+  "please_add_order_lines": "Please add at least one order line",
+  "creating_order": "Creating sales order...",
+  "failed_to_create_order": "Failed to create sales order",
+  "sales_order_created": "Sales order created successfully",
+  "delivery_failed": "Failed to confirm delivery",
+  "error_occurred": "An unexpected error occurred",
+
+  "warning_cash_payment": "Will be treated as cash in sales rep wallet",
+
+
+  "statement": "Statement",
+  "from": "From",
+  "to": "To",
+  "select": "Select",
+  "filter": "Filter",
+  "final_balance": "Final Balance",
+  "opening_balance": "Opening Balance",
+  "partner": "Partner",
+  "move": "Move",
+  "type": "Type",
+  "ref": "Ref",
+  "credit": "Credit",
+  "running_balance": "Running Balance",
+
+  "loan_details": "Loan Details",
+  "loan_amount": "Loan Amount",
+  "term": "Term",
+  "months": "months",
+  "start_date": "Start Date",
+  "installments": "Installments",
+  "installment": "Installment",
+  "installment_amount": "Installment Amount",
+  "interest": "Interest",
+  "no_loan_data": "No loan data found",
+  "error_loading_loan_details": "Error loading loan details",
+
+
+
+
+  "my_loan_requests": "My Loan Requests",
+  "add_new_loan": "Add New Loan",
+  "start": "Start",
+  "error_fetching_loans": "Error fetching loan list",
+
+
+
+
+  "approval_requests": "Approval Requests",
+  "status": "Status",
+
+  "approval_details": "Approval Details",
+  "create_date": "Created At",
+  "new_request": "New Request",
+  "new": "New",
+  "approved": "Approved",
+  "refused": "Refused",
+  "loans": "Loans",
+  "barcode": "barcode",
+
+
+
+  "sales_orders": "Sales Orders",
+  "search_by_customer_or_product": "Search by Customer or Product",
+  "error_fetching_orders": "Error fetching orders",
+  "no_matching_orders": "No matching orders.",
+  "order": "Order",
+
+
+  "customer_payments": "Customer Payments",
+  "no_payments_found": "No payments found.",
+  "method": "Method",
+  "payment_number": "Payment #",
+  "add_payment": "Add Payment",
+  "close": "Close",
+  "posted": "Posted",
+  "error_loading_payments": "Error loading payments",
+
+
+  "customer_payment": "Customer Payment",
+  "memo": "Memo",
+  "payment_method": "Payment Method",
+  "save_payment": "Save Payment",
+  "print_payment": "Print Payment",
+  "share": "Share",
+  "payment_saved": "✅ Payment saved",
+  "failed_to_save_payment": "❌ Failed to save payment",
+  "fill_required_fields": "Fill all required fields",
+  "not_available": "N/A",
+
+
+
+
+
+
+
+
+
+  "employee_loan_request": "Employee Loan Request",
+  "term_months": "Term (months)",
+  "apply_interest": "Apply Interest",
+  "interest_type": "Interest Type",
+  "interest_rate": "Interest Rate (%)",
+
+
+
+
+  "employee_target_comparison": "Employee Target Comparison",
+  "month": "Month",
+  "all": "All",
+  "All": "All",
+  "done": "Done",
+
+
+  "actual": "Actual",
+  "collection": "Collection",
+
+
+
+  "visit_plan_reports": "Visit Plan Reports",
+  "select_date_range": "Select Date Range",
+  "show_all_visits": "Show All Visits",
+  "hide_zero_visits": "Hide Zero Visits",
+  "group_by_day": "Group by Day",
+  "group_by_month": "Group by Month",
+  "showing_only_non_zero_visits": "Showing only non-zero sales/payments visits",
+  "total_payments": "Total Payments",
+  "no_visit_reports_found": "No visit reports found",
+  "weekday": "Weekday",
+  "distance_km": "Distance (km)",
+  "sales_value": "Sales Value",
+  "payments_value": "Payments Value",
+  "this_payment_term_requires_more_days_than_allowed": "This payment term requires more days than allowed",
+
+  "state_location": "State",
+  "employee_self_services": "Employee Self Services",
+
+
+
+
+
+
+  "new_leave_request": "New Leave Request",
+  "leave_type": "Leave Type",
+  "notes": "Notes",
+  "pick_dates": "Pick Dates",
+  "no_date_selected": "No date range selected",
+  "fill_all_fields": "Please fill all required fields",
+  "leave_created": "Leave Created. ID: {id}",
+  "leave_failed": "Failed to create leave request",
+  "leave_error_title": "Leave Request Failed",
+
+  "my_leave_requests": "My Leave Requests",
+  "no_leave_requests": "No leave requests found.",
+  "leave": "Leave",
+  "view": "View",
+  "lot_name": "Lot name",
+  "warehouse_name": "Warehouse Name",
+  "waiting_approval": "Waiting Approval",
+  "first_approved": "First Approved",
+  "confirm_selection": "Confirm Selection",
+  "no_products_to_show_in": "No products to show in : ",
+  "user_name": "Username",
+  "direct_invoice": "Direct Invoice",
+
+  "price_with_tax": "Price With Tax",
+
+  "planogram": "Planogram",
+
+
+  "pay_cash": "Cash",
+  "pay_credit": "Credit",
+
+  "maintenance_list": "maintenance list",
+
+
+  "equipments" : "Equipments",
+  "maintenance_requests" : "Maintenance Requests",
+  "customer_location_missing": "Customer location is missing",
+  "please_update_to_continue": "Please update the location to continue",
+
+
+  "previous_day": "Previous day",
+  "next_day": "Next day",
+
+  "region_sa": "Region (SA)",
+  "national_address_additional_number": "National Address Additional Number",
+  "vat_attachment": "VAT Attachment",
+  "ct_attachment": "CT Attachment",
+  "national_address_attachment": "National Address Attachment",
+  "pick_attachment": "Pick attachment",
+
+
+
+
+  "save": "Save",
+  "saved_successfully": "Saved successfully",
+  "save_failed": "Save failed",
+
+  "commercial_name": "Commercial Name",
+  "municipal_license_attachment": "Municipal License Attachment",
+  "owner_id_document_attachment": "Owner ID Document Attachment",
+
+
+  "sort_product": "Product",
+  "sort_quantity": "Quantity",
+  "sort_price": "Price",
+  "sort_subtotal": "Subtotal",
+  "sort_expiry_soonest": "Expiry: Soonest",
+  "sort_expiry_latest": "Expiry: Latest",
+  "ascending": "Ascending",
+  "descending": "Descending",
+
+  "complete_kyc": "Complete KYC",
+
+
+
+
+
+
+
+
+
+
+  "customers_inventory": "Customers Inventory",
+  "filtered_by_customer": "Filtered by Customer",
+  "no_customer": "(No Customer)",
+  "shelf": "Shelf",
+  "storage": "Storage",
+  "shelf_expiration": "Shelf Expiration",
+  "storage_expiration": "Storage Expiration",
+  "branch": "Branch",
+  "notes1": "Notes 1",
+  "notes2": "Notes 2",
+  "refresh": "Refresh",
+  "clear": "Clear",
+  "saved": "Saved",
+  "expired_days": "Expired ({0}d)",
+  "near_days": "Near ({0}d)",
+  "invalid_number": "Invalid number",
+  "invalid_date": "Invalid date",
+  "no_records_for_customer": "No records for this customer",
+  "no_records_found": "No records found",
+  "something_went_wrong": "Something went wrong",
+  "try_again": "Try Again",
+
+
+  "owner_information": "Owner Information",
+  "owner_name": "Owner Name",
+  "owner_mobile": "Owner Mobile",
+  "open_my_inventory": "Customer Inventory",
+
+
+
+  "customer_inventory": "Customer Inventory",
+  "kyc_status": "Customer info Completion",
+
+  "kyc_missing": "Missing",
+
+  "vat_number": "VAT Number",
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "screen_title": "Create Transfer",
+  "direction": "Direction",
+  "from_my_location": "From my location",
+  "to_my_location": "To my location",
+  "my_location": "My Location",
+  "select_other_location": "Select other location",
+  "pick": "Pick",
+  "computed": "Computed",
+  "source": "Source",
+  "destination": "Destination",
+  "header": "Header",
+  "select_picking_type": "Select picking type",
+  "scheduled_date_optional": "Scheduled Date (optional)",
+  "note_optional": "Note (optional)",
+  "confirm_now": "Confirm now",
+  "assign_now": "Assign now",
+  "validate_now": "Validate now",
+  "products": "Products",
+  "select_product": "Select product",
+  "description_optional": "Description (optional)",
+  "create_transfer": "Create Transfer",
+  "select_location_title": "Select Location",
+  "prev": "Prev",
+  "next": "Next",
+  "select_product_title": "Select Product",
+  "select_picking_type_title": "Select Picking Type",
+  "err_pick_type_and_locations": "Pick a type and both locations.",
+  "err_add_product": "Add at least one product with qty > 0",
+  "created": "Created",
+  "TransfersList": "Inventory Transfers",
+
+  "approval_status": "Approval Status",
+  "pending_approval": "Pending Approval",
+
+
+
+"operation_type": "Operation Type", "change": "Change", "locked": "Locked",
+
+
+
+
+  "transfers_title": "Transfers",
+  "search_by_name_origin": "Search by Name / Origin",
+  "no_results": "No transfers found",
+  "pull_to_refresh": "Pull to refresh to retry",
+  "created_success": "Created",
+  "origin": "Origin",
+  "scheduled": "Scheduled",
+  "done_on": "Done on",
+  "load_more": "Load more",
+  "state_draft": "Draft",
+  "state_confirmed": "Waiting",
+  "state_assigned": "Ready",
+  "state_done": "Done",
+  "state_cancel": "Cancelled",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "expired": "Expired",
+  "sort": "Sort",
+  "expiry_soonest": "Expiry — Soonest first",
+  "expiry_latest": "Expiry — Latest first",
+  "hide_zero": "Hide zero qty",
+
+
+
+  "show_n_customers": "Show number of customers",
+
+
+  "network_error_try_again": "Network error, try again",
+
+  "district": "District",
+  "building_number": "Building Number",
+  "postal_code": "Postal Code",
+
+  "related": "Related",
+  "print": "Print",
+
+  "isQuotation": "Is Quotation",
+
+  "maximum": "maximum",
+  "full_route": "full_route",
+
+
+
+
+
+
+
+
+
+
+  "price_incl_tax_colon": "Price (incl. VAT):",
+  "subtotal_incl_tax_colon": "Subtotal (incl. VAT):",
+  "vat_colon": "VAT:",
+  "total_colon": "Total:",
+
+
+  "original": "Original",
+  "discount_percent": "Discount %",
+  "unit_after": "Unit (After)",
+  "subtotal_excl_vat": "Subtotal (excl. VAT):",
+  "total_incl_vat": "Total (incl. VAT):",
+
+
+  "sar": "sar",
+
+
+  "payment_from_sale_detail": "Payment",
+  "returns_from_sale_detail": "Return Items",
+
+
+
+
+
+  "decrease": "Decrease",
+  "increase": "Increase",
+  "remove": "Remove",
+
+
+  "warning": "Warning",
+  "refill_limit_reached": "Refill request exceeds your available stock limit.",
+  "available": "Available",
+
+  "failed_to_create_request": "Failed to create request",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "sales_orders_lines": "Sales Order Lines",
+  "expand_all": "Expand all",
+  "collapse_all": "Collapse all",
+
+
+  "return_items": "Return Items",
+  "select_all": "Select All",
+  "fill_max": "Fill Max",
+  "sold": "Sold",
+  "unit": "Unit",
+  "qty_to_return": "Qty to return",
+  "tax": "Tax",
+  "return": "Return",
+  "returns": "Returns",
+  "out_of_stock": "Out Of Stock",
+  "Database": "Database",
+  "show_unavailable": "Show Unavailable",
+
+  "select_at_least_one": "Select at least one line",
+  "return_created": "Return created",
+  "return_failed_code": "Return failed: HTTP {{code}}",
+  "return_error_msg": "Return error: {{msg}}",
+
+  "saving": "Saving",
+
+
+
+  "arabic_name": "Arabic Name",
+  "vat_must_be_15_digits": "vat must be 15 digits",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "pay": " Pay ",
+
+  "no_lines": "No lines",
+  "table_product": "Product",
+  "table_qty": "Qty",
+  "table_original_unit": "Original",
+  "table_discount_pct": "Discount %",
+  "table_unit_after": "Unit (After)",
+  "table_subtotal": "Subtotal",
+  "table_vat": "VAT",
+  "table_total_incl_vat": "Total (Incl. VAT)",
+  "summary_subtotal_excl_vat": "Subtotal (excl. VAT)",
+  "summary_vat": "VAT",
+  "summary_total_incl_vat": "Total (incl. VAT)",
+  "actions_return_items": "Return Items",
+  "actions_paid": "Paid",
+  "actions_processing": "Processing...",
+  "actions_pay_amount": "Pay",
+
+
+
+
+
+
+
+
+  "credit_note": "Credit Note",
+  "return_details": "Return Details",
+  "export_pdf": "Export to PDF",
+  "no_data": "No data available",
+
+  "account": "Account",
+  "label": "Label",
+
+
+
+
+  "reference": "Reference",
+  "invoice_date": "Invoice Date",
+  "currency": "Currency",
+
+
+
+
+
+
+  "payment_state": "Payment State",
+
+
+  "paid": "paid",
+  "partial": "partial",
+  "in_payment": "in payment",
+  "not_paid": "not paid",
+
+  "preview": "Preview",
+  "open_pdf": "Open PDF",
+  "print_pdf": "Print PDF",
+  "share_pdf": "Share PDF",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "processing_delivery": "Processing delivery...",
+  "delivery_created_emoji": "✅ Delivery created",
+  "creating_invoice": "Creating invoice...",
+  "invoice_created_emoji": "✅ Invoice created",
+  "invoice_failed": "Invoice failed",
+  "confirming_quotation": "Confirming quotation...",
+  "quotation_confirmed_emoji": "✅ Sales Order confirmed",
+  "confirm_failed": "Confirm failed",
+  "select_paper_size": "Select Paper Size",
+  "roll_80": "Roll 80",
+  "a4": "A4",
+  "roll_57": "Roll 57",
+  "share_invoice": "Share Invoice",
+  "partially_paid": "Partially Paid",
+  "invoiced": "Invoiced",
+  "partially_invoiced": "Partially Invoiced",
+  "not_invoiced": "Not Invoiced",
+  "delivered": "Delivered",
+  "partially_delivered": "Partially Delivered",
+  "not_delivered": "Not Delivered",
+  "deliver": "Deliver",
+  "order_info": "Order Info",
+  "amounts_invoicing": "Amounts & Invoicing",
+  "dates_delivery": "Dates & Delivery",
+  "order_lines": "Order Lines",
+  "picking_policy": "Picking Policy",
+  "country": "Country",
+  "currency_rate": "Currency Rate",
+  "price_includes_tax": "Price Includes Tax",
+  "amount_untaxed": "Amount (Untaxed)",
+  "amount_tax": "Tax",
+  "total_amount": "Total Amount",
+  "to_invoice": "To Invoice",
+  "paid_amount": "Paid",
+  "unpaid": "Unpaid",
+  "invoice_status": "Invoice Status",
+  "to_invoice_lines": "To Invoice (lines)",
+  "order_date": "Order Date",
+  "validity_date": "Validity Date",
+  "expected_delivery": "Expected Delivery",
+  "qty_to_deliver_sum": "Qty to Deliver (sum)",
+  "refunded": "Refunded",
+  "credit_note_created": "Credit Note Created",
+  "credit_note_failed": "Failed to create credit note",
+  "not_allowed_change_date": "You are not allowed to change date",
+
+  "approved_by_coach": "",
+  "pending_coach": "...",
+
+
+
+
+
+
+
+  "changes": "Changes",
+  "no_changes": "No changes yet",
+
+  "kyc_complete": "KYC Complete",
+
+  "error_details": "Error details",
+  "request_timed_out": "The request timed out.",
+  "bad_response_format": "Unexpected response format.",
+  "server_unreachable": "Server unreachable.",
+
+  "last_edit_with_colon": "Last edit: ",
+
+  "copy": "Copy",
+  "copied_to_clipboard": "Copied to clipboard",
+  "call_not_supported": "Calling is not supported on this device",
+
+
+  "visit_plan": "Visit Plan",
+  "visit_plans": "Visit Plans",
+  "employee_with_colon": "Employee: ",
+  "actual_employee_with_colon": "Actual: ",
+  "orders_total_sar": "Orders Total: ",
+  "payments_total_sar": "Payments: ",
+  "success_with_colon": "Success: ",
+  "expected_distance_km_with_colon": "Distance (km): ",
+  "allowed_today": "Allowed Today",
+  "out_of_window": "Out of Window",
+  "confirmed": "Confirmed",
+  "orders_with_colon": "Orders: ",
+  "payments_with_colon": "Payments: ",
+  "images_with_colon": "Images: ",
+  "time_with_colon": "Time: ",
+  "open_map": "Open Map",
+  "open_customer": "Open Customer",
+  "kyc_ok": "KYC Complete",
+  "kyc_missing_with_colon": "Missing: " ,
+
+
+
+  "edit_limits": "Edit limits",
+  "max_cash_limit": "Max cash limit",
+  "max_customer_credit_limit": "Max customer credit limit",
+  "max_cash_limit_with_colon": "Cash limit: ",
+  "stock_value_limit_with_colon": "Stock limit: ",
+  "max_customer_credit_limit_with_colon": "Customer credit: ",
+  "enter_valid_number": "Enter a valid number",
+  "must_be_non_negative": "Must be non-negative",
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "my_team": "My Team",
+  "show_n_records": "Show",
+
+  "job_with_colon": "Job: ",
+  "dept_with_colon": "Department: ",
+  "manager_with_colon": "Manager: ",
+  "coach_with_colon": "Coach: ",
+
+
+
+
+  "request_updated_successfully": "Request updated successfully",
+
+  "refill_slash_unload": "Refill / Unload",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "assets": "Assets",
+  "search_assets_hint": "Search by name/FA/SN",
+  "empty_assets": "No assets found",
+
+  "create_asset": "Create Asset",
+  "edit_asset": "Edit Asset",
+  "asset_name": "Asset Name",
+  "fixed_asset_number": "Fixed Asset Number",
+  "serial_number": "Serial Number",
+
+  "brand_id": "Brand (ID)",
+  "model_id": "Model (ID)",
+  "location_id": "Location (ID)",
+  "cost_center_id": "Cost Center (ID)",
+  "depr_policy_id": "Depreciation Policy (ID)",
+  "service_life_years": "Service Life (Years)",
+
+  "value": "Value",
+  "account_asset_id": "Asset Account",
+  "account_depreciation_id": "Accumulated Depreciation",
+  "account_depreciation_expense_id": "Depreciation Expense",
+  "journal_id": "Journal",
+  "more_options": "More options",
+
+  "create": "Create",
+  "created_ok": "Created successfully",
+
+  "load_failed": "Load failed:",
+  "saved_success": "Saved successfully",
+
+  "asset": "Asset",
+  "filters": "Filters",
+  "scan_qr": "Scan QR",
+
+  "save_and_add_new": "Save & Add New",
+  "image_main": "Main Image",
+  "camera": "Camera",
+  "image_2": "Image 2",
+  "image_3": "Image 3",
+  "image_4": "Image 4",
+  "capture_next": "Capture Next",
+
+  "capture_all": "Capture 4",
+  "please_fill_mandatory_accounts": "Please select all mandatory account and journal fields",
+  "check_required_fields": "Please check required fields or permissions",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "refresh_lists": "Refresh lists",
+  "lists_refreshed": "Lists refreshed",
+  "queued_for_upload": "Queued for upload",
+  "saved_ok": "Saved",
+
+  "pending_uploads": "pending uploads",
+
+  "asset_description": "Asset Description",
+  "you_are_checked_out": "You are checked out",
+  "distance_to_zone": "Distance to zone",
+  "allowed_radius": "Allowed radius",
+  "checkin_not_allowed_here": "Check-in is not allowed here",
+
+  "BrandListScreen": "Brand List",
+  "empty": "No data available",
+
+
+  "manufacturer_id": "Manufacturer",
+  "color1_id": "Primary Color",
+  "color2_id": "Secondary Color",
+  "owning_entity_id": "Owning Entity",
+  "asset_status_id": "Asset Status",
+  "responsible_department_id": "Responsible Department",
+  "acquisition_method_id": "Acquisition Method",
+
+  "fixed_asset_number_mof": "Fixed Asset Number (MOF)",
+  "responsible_person_id_code": "Responsible Person ID Code",
+  "responsible_person_national_address": "Responsible Person National Address",
+  "opening_value": "Opening Value",
+  "physical_inventory_date": "Physical Inventory Date",
+  "not_set": "Not Set",
+  "uom_id": "Unit of Measure",
+
+
+  "basic_information": "Basic Information",
+  "classification": "Classification",
+  "ownership_and_status": "Ownership & Status",
+  "colors_and_mof": "Colors & MOF",
+  "accounting": "Accounting",
+
+
+
+
+  "asset_code": "Asset Code",
+  "responsible_person_id": "Responsible Person",
+  "show_all_fields": "Show All Fields",
+  "basic_fields": "Basic Fields",
+  "asset_number": "Asset Number",
+  "asset_type_id": "Asset Type"
+
+
+
+}

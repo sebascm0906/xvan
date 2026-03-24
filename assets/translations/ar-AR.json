@@ -1,0 +1,1132 @@
+{
+  "sale": "امر بيع",
+  "assigned": "تم تعيين",
+  "sent": "مرسل",
+  "to_approve": "بإنتظار الموافقة",
+  "welcome_back": "مرحبا!",
+  "dashboard": "لوحة التحكم",
+  "check_in": "الحضور",
+  "home": "الرئيسية",
+  "services": "الخدمات",
+  "near": "عملاء قريبون",
+  "picking_to_deliver": "توصيل",
+  "employee_movement_map": "تتبع الموظفين",
+  "reports": "التقارير",
+  "supervisor_stat": "احصائيات المشرف",
+  "supervisor_stat_map": "-خريطه-احصائيات المشرف",
+  "emp_stat": "تقرير مندوب المبيعات",
+  "emp_stat_line": "تقرير مندوب المبيعات (مفصل)",
+  "inventory": "المخزون",
+  "logout": "تسجيل الخروج",
+  "exit_app": "تسجيل الخروج",
+  "employee_name": "اسم الموظف",
+  "employee_id": "رقم الموظف",
+  "company": "الشركة",
+  "company_vat": "الرقم الضريبي",
+  "warehouse_id": "مستودع",
+  "stock_usage": "استخدام المخزون",
+  "stock_value": "قيمة المخزون",
+  "stock_value_limit": "الحد الاقصى لقيمة المخزون",
+  "current_stock_value": "قيمة المخزون",
+  "cash_in_hand": "النقدية",
+  "my_info": "معلوماتي",
+  "inventory_management": "إدارة المخزون",
+  "refill_requests": "طلبات التعبئة",
+  "submit_and_track_refills": "إرسال وتتبع طلبات التعبئة",
+  "unload_requests": "طلبات التفريغ",
+  "unload_inventory": "تفريغ المخزون الزائد",
+  "monitor_stock": "مراقبة وتعديل المخزون",
+  "supervisor_view": "عرض المشرف",
+  "monitor_refill_approvals": "مراقبة الموافقات على التعبئة",
+  "admin_view": "عرض المشرف العام",
+  "inventory_admin_controls": "ضبط مشرف المخزون",
+  "overdue_invoices_exist": "❌ توجد فواتير متأخرة",
+  "max_unpaid_invoices_exceeded": "⚠️ تم تجاوز الحد الأقصى للفواتير غير المدفوعة",
+  "credit_limit_exceeded": "❌ تم تجاوز حد الائتمان",
+  "low_credit_remaining": "⚠️ الائتمان المتبقي منخفض",
+  "credit_good_standing": "✅ الائتمان في وضع جيد",
+  "refreshing": "جاري التحديث...",
+  "refresh_credit_info": "تحديث معلومات الائتمان",
+  "credit_info_refreshed": "🔄 تم تحديث معلومات الائتمان",
+  "max_allowed_unpaid_due_invoices": "الحد الأقصى للفواتير غير المدفوعة",
+  "unpaid_invoices": "الفواتير غير المدفوعة",
+  "due": "مستحقة",
+  "non_due": "غير مستحقة",
+  "remaining_credit": "الائتمان المتبقي",
+  "used": "المستخدم",
+  "refresh_totals": "تحديث الإجماليات",
+  "visits": "الزيارات",
+  "route": "المسار",
+  "pending_visits": "الزيارات المعلقة",
+  "open_location": "فتح الموقع",
+  "distance": "المسافة",
+  "start_visit": "بدء الزيارة",
+  "end_visit": "إنهاء الزيارة",
+  "visit_started": "تم بدء الزيارة",
+  "visit_ended": "تم إنهاء الزيارة",
+  "action_not_allowed": "الإجراء غير مسموح",
+  "cannot_start_visit": "لا يمكن بدء الزيارة",
+  "failed_to_load_data": "فشل في تحميل البيانات",
+  "could_not_open_map": "تعذر فتح الخريطة",
+  "visit_title": "📍زيارة",
+  "update_to_my_location": "تحديث موقع العميل",
+  "all_sales": "مبيعات سابقة",
+  "new_order": "بيع جديد",
+  "visit_number": "📍الزيارة رقم",
+  "location": "الموقع",
+  "photos": "الصور",
+  "payments": "مدفوعات",
+  "add": "إضافة",
+  "add_new": "إضافة",
+  "call_phone": "اتصال بالهاتف",
+  "call_mobile": "اتصال بالموبايل",
+  "whatsapp": "واتساب",
+  "contact_customer": "🔽 تواصل",
+  "contact": "🔽 تواصل",
+  "hide_contact_options": "🔼 إخفاء خيارات التواصل",
+  "customer_info": "🧾 معلومات العميل",
+  "allow_change_gps": "السماح بتغيير الموقع",
+  "update_to_current_location": "تحديث إلى موقعي الحالي",
+  "total_debit": "إجمالي المدين",
+  "favorite_summary": "الملخص المفضل",
+  "vat": "الضريبة",
+  "total_sales": "إجمالي المبيعات",
+  "credit_limit": "حد الائتمان",
+  "do_you_want_to_update_location": "هل تريد جلب موقعك الحالي وتحديث موقع العميل؟",
+  "gps_disabled": "تم تعطيل نظام تحديد المواقع (GPS).",
+  "could_not_initiate_call": "❌ لم يتم بدء المكالمة.",
+  "whatsapp_not_available": "❌ تطبيق واتساب غير متاح.",
+  "failed_to_refresh_visit": "❌ فشل في تحديث بيانات الزيارة",
+  "cannot_create_due": "❌ لا يمكن إنشاء طلب جديد: هناك فواتير غير مدفوعة ومتأخرة!",
+  "cannot_create_credit_exceeded": " : ❌ لا يمكن إنشاء طلب جديد: تم تجاوز الحد الائتماني!",
+  "cannot_create_max_invoices": "❌ لا يمكن إنشاء طلب جديد: عدد الفواتير غير المدفوعة تجاوز الحد المسموح!",
+  "refresh_failed": "فشل تحديث الإجماليات",
+  "gps_is_disabled": "نظام تحديد المواقع غير مفعل.",
+  "transactions": "الحركات",
+  "confirm_gps_update": "تأكيد تحديث الموقع",
+  "confirm_gps_message": "هل تريد تحديد موقعك الحالي وتحديث موقع العميل؟",
+  "cancel": "إلغاء",
+  "confirm": "تأكيد",
+  "call": "اتصال",
+  "duration": "⏱️ المدة",
+  "missing_photos": "الصور مفقودة",
+  "must_attach_photo": "يجب إرفاق صورة واحدة على الأقل لإنهاء الزيارة.",
+  "end_visit_title": "إنهاء الزيارة",
+  "is_closed": "تم الإغلاق؟",
+  "agent_notes": "ملاحظات المندوب",
+  "failure_reason": "سبب الفشل",
+  "select_failure_reason": "يرجى اختيار سبب الفشل",
+  "confirm_end": "تأكيد الإنهاء",
+  "action_not_allowed_credit": "❌ لا يمكن إنشاء طلب جديد: تم تجاوز حد الائتمان!",
+  "action_not_allowed_due": "❌ لا يمكن إنشاء طلب جديد: هناك فواتير مستحقة غير مدفوعة!",
+  "action_not_allowed_invoices": "❌ لا يمكن إنشاء طلب جديد: تم تجاوز عدد الفواتير غير المدفوعة المسموح بها!",
+  "allow_skip_once": "تم السماح بتجاوز التحقق مرة واحدة!",
+  "customer_updated": "✅ تم تحديث العميل.",
+  "failed_refresh": "❌ فشل تحديث بيانات الزيارة",
+  "error_refresh": "❌ خطأ: ",
+  "customer_update_failed": "فشل تحديث بيانات العميل",
+  "mins": "د",
+  "failed": "❌ فشل",
+  "yes": "Yes",
+  "no": "No",
+  "nearest_customers": "أقرب العملاء",
+  "sorted_by": "مرتبة حسب",
+  "search_customers": "ابحث عن العملاء...",
+  "sort_by": "الترتيب حسب",
+  "nearest": "📍 الأقرب",
+  "highest_sales": "💰 أعلى المبيعات",
+  "highest_sales": "💰 أعلى المبيعات",
+  "most_visits": "🧭 أكثر الزيارات",
+  "highest_balance": "📉 أعلى الرصيد",
+  "oldest_purchase": "📆 أقدم عملية شراء",
+  "navigate": "انتقل",
+  "top_items": "🧾 أهم الأصناف",
+  "balance": "الرصيد",
+  "last_purchase": "🕓 آخر عملية شراء",
+  "first_purchase": "📅 أول عملية شراء",
+  "success": "✅ ناجحة",
+  "sales_from_visits": "🧾 مبيعات من الزيارات",
+  "payments_from_visits": "💵 مدفوعات من الزيارات",
+  "payment_ratio": "⚖️ نسبة الدفع",
+  "create_order": "إنشاء طلب",
+  "create_payment": "إنشاء سداد",
+  "overdue_balance": "❌ رصيد متأخر",
+  "no_recent_purchases": "⚠️ لا توجد عمليات شراء حديثة",
+  "active": "✅ نشط",
+  "auto_refresh_settings": "إعدادات التحديث التلقائي",
+  "enable_auto_refresh": "تفعيل التحديث التلقائي",
+  "refresh_interval": "فاصل التحديث (دقيقة)",
+  "apply": "تطبيق",
+  "error_loading_data": "حدث خطأ أثناء تحميل البيانات",
+  "refill_stock": "تحميل المخزون",
+  "select_product_to_add": "اختر منتجًا لإضافته إلى الطلب:",
+  "search_product": "بحث عن منتج",
+  "showing_in_stock": "عرض المنتجات المتوفرة فقط",
+  "showing_all_products": "عرض جميع المنتجات",
+  "unit_price": "سعر الوحدة",
+  "on_hand": "المتوفر",
+  "edit": "تعديل",
+  "update": "تحديث",
+  "subtotal": "الإجمالي الفرعي",
+  "selected_products_summary": "المنتجات المختارة (عدد العناصر: {items}، الكمية: {qty})",
+  "total_refill_value": "إجمالي قيمة التعبئة: {value} ريال",
+  "submit": "إرسال",
+  "refill_limit_exceeded": "قيمة طلب التعبئة تتجاوز الحد المتاح من المخزون.\nالمتاح: {available} ريال",
+  "request_created": "تم إنشاء الطلب: المعرف {id}",
+  "request_failed": "فشل في إنشاء الطلب",
+  "total": "الاجمالي",
+  "amount": "المبلغ",
+  "draft": "جديد",
+  "Draft": "جديد",
+  "filter_by_status": "تصفية حسب الحالة:",
+  "no_refill_requests_found": "لا توجد طلبات إعادة تعبئة.",
+  "supervisor_refill_requests": "طلبات مشرف إعادة التعبئة",
+  "my_refill_requests": "طلباتي لإعادة التعبئة",
+  "new_refill_request": "طلب إعادة تعبئة جديد",
+  "warehouse": "المستودع",
+  "state": "الحالة",
+  "state_location": "المنطقة",
+  "request_date": "تاريخ الطلب",
+  "source_warehouse_id": "مستودع المصدر",
+  "destination_warehouse_id": "مستودع الوجهة",
+  "mark_as_received": "تأكيد الاستلام",
+  "approve": "الموافقة",
+  "edit_request": "تعديل الطلب",
+  "qty": "الكمية",
+  "request_approved_successfully": "تمت الموافقة على الطلب بنجاح",
+  "approval_failed": "فشلت الموافقة",
+  "request_marked_received": "تم تأكيد استلام الطلب",
+  "receiving_failed": "فشل في الاستلام",
+  "request_deleted": "تم حذف الطلب بنجاح",
+  "failed_to_delete": "فشل حذف الطلب",
+  "pending": "قيد الانتظار",
+  "in_progress": "جاري العمل",
+  "In_progress": "جاري العمل",
+  "completed": "مكتمل",
+  "create_delivery": "تسليم مباشر",
+  "order_for": "طلب لـ",
+  "all_products": "كل المنتجات",
+  "payment_term_colon": "شروط الدفع:",
+  "require_delivery": "يتطلب التوصيل",
+  "require_merchandising": "يتطلب ترتيب المنتجات",
+  "payment_term": "شروط الدفع",
+  "add_product": "إضافة منتج",
+  "quantity_colon": "الكمية:",
+  "price_colon": "السعر:",
+  "discount_colon": "الخصم:",
+  "subtotal_colon": "الإجمالي:",
+  "removed": "تم الحذف",
+  "vat_15_percent": "ضريبة القيمة المضافة",
+  "print_invoice": "طباعة الفاتورة",
+  "save_order": "حفظ الطلب",
+  "hide_details": "إخفاء التفاصيل",
+  "show_details": "عرض التفاصيل",
+  "order_exceeds_credit_limit": "الطلب يتجاوز حد الائتمان المتاح للعميل!",
+  "quantity": "الكمية",
+  "customer_price": "سعر العميل",
+  "subtotal_with_colon": "الإجمالي :",
+  "check_my_price": "تحقق من سعري",
+  "order_created_success": "تم إنشاء الطلب بنجاح، رقم: ",
+  "order_confirmed_invoice_id": "تم تأكيد الطلب. رقم الفاتورة:",
+  "order_confirmed_no_invoice": "تم تأكيد الطلب، لكن لم يتم إنشاء فاتورة",
+  "invoice": "فاتورة",
+  "max_price": "اقل سعر",
+  "min_price": "اعلى سعر",
+  "posted_successfully": "تم الترحيل بنجاح",
+  "failed_to_post_invoice": "فشل في ترحيل الفاتورة",
+  "unknown_error": "خطأ غير معروف",
+  "failed_to_fetch_price": "فشل في جلب السعر",
+  "search": "بحث",
+  "category": "فئة",
+  "stock": "مخزون",
+  "price": "سعر",
+  "no_products_found": "لم يتم العثور على أي منتجات.",
+  "confirm_delivery": "تأكيد التوصيل",
+  "are_you_sure_confirm_delivery": "هل أنت متأكد من تأكيد التوصيل للطلب رقم",
+  "delivery_confirmed": "تم تأكيد التوصيل للطلب رقم",
+  "failed_to_confirm_delivery": "فشل في تأكيد التوصيل",
+  "search_pickings": "بحث ...",
+  "no_pickings_found": "لا توجد توصيلات",
+  "no_name": "بدون اسم",
+  "unknown": "غير معروف",
+  "sale_number": "طلب رقم",
+  "view_on_map": "عرض على الخريطة",
+  "open_in_google_maps": "افتح في خرائط جوجل",
+  "customer_group": "مجموعة العملاء",
+  "unknown_group": "مجموعة غير معروفة",
+  "no_move_lines": "لا توجد تفاصيل",
+  "no_description": "بدون وصف",
+  "product": "المنتج",
+  "order_details": "تفاصيل الطلب",
+  "name": "الاسم",
+  "id": "الرقم",
+  "company_name": "اسم الشركة",
+  "continue": "استمرار",
+  "test_server": "الخادم التجريبي",
+  "company_required": "اسم الشركة مطلوب.",
+  "company_not_found": "الشركة غير موجودة. حاول مرة أخرى.",
+  "company_does_not_exist": "الشركة غير موجودة.",
+  "invalid_server_response": "استجابة غير صالحة من الخادم.",
+  "employee_login": "تسجيل دخول الموظف",
+  "employee_login_with_company": "تسجيل دخول الموظف - ",
+  "employee_barcode": "باركود الموظف",
+  "employee_pin": "الرقم السري للموظف",
+  "remember_me": "تذكرني",
+  "login": "تسجيل الدخول",
+  "please_enter_barcode_and_pin": "يرجى إدخال الباركود والرقم السري",
+  "search_employee": "بحث عن موظف",
+  "today": "اليوم",
+  "yesterday": "أمس",
+  "this_month": "هذا الشهر",
+  "last_month": "الشهر الماضي",
+  "this_year": "هذا العام",
+  "last_year": "العام الماضي",
+  "successful": "الناجحة",
+  "sales": "المبيعات",
+  "journal": "دفتر اليومية",
+  "debit": "مدين",
+  "visits_bar_chart": "مخطط الأعمدة للزيارات",
+  "visits_pie_chart": "مخطط دائري للزيارات",
+  "visits_line_chart": "مخطط خطي للزيارات",
+  "journal_balance": "ميزان اليومية",
+  "current": "الحالي",
+  "max_limit": "الحد الاقصى",
+  "customer_list": "العملاء",
+  "my_customers": "عملائي",
+  "search_hint": "ابحث بالاسم أو المجموعة أو البريد أو الجوال",
+  "no_customers_found": "لم يتم العثور على عملاء",
+  "group_with_colon": "المجموعة:",
+  "email_with_colon": "البريد الإلكتروني:",
+  "mobile_with_colon": "الجوال:",
+  "group": "المجموعة",
+  "email": "البريد الإلكتروني",
+  "mobile": "رقم الجوال",
+  "street": "الشارع",
+  "street_2": "الشارع ٢",
+  "zip": "الرمز البريدي",
+  "attachments": "المرفقات",
+  "image_uploaded": "تم رفع الصورة",
+  "upload_failed": "فشل رفع الصورة",
+  "email_action": "إرسال بريد",
+  "mobile_not_available": "رقم الجوال غير متوفر",
+  "email_not_available": "البريد الإلكتروني غير متوفر",
+  "not_provided": "غير متوفر",
+  "customer": "العميل",
+  "new_customer": "عميل جديد",
+  "save_customer": "حفظ العميل",
+  "required": "مطلوب",
+  "error": "خطأ",
+  "location_not_available": "الموقع غير متوفر",
+  "not_allowed_to_create_customer": "لا يُسمح لك بإنشاء عميل",
+  "target": "المستهدف",
+  "employee_movement": "حركة الموظف",
+  "latest_location_only": "الموقع الأخير فقط",
+  "day": "اليوم",
+  "hour": "الساعة",
+  "minute": "الدقيقة",
+  "reload_data": "تحديث البيانات",
+  "employee": "الموظف",
+  "date": "التاريخ",
+  "time": "الوقت",
+  "speed": "السرعة",
+  "latitude": "خط العرض",
+  "longitude": "خط الطول",
+  "unload_request_failed": "فشل في إنشاء طلب التفريغ",
+  "unload_stock": "طلب التفريغ",
+  "select_products": "اختر منتجات",
+  "items": "الاصناف",
+  "total_value": "اجمالي القيمه",
+  "edit_refill_request": "تعديل طلب التعبئة",
+  "unnamed": "بدون اسم",
+  "selected_product": "المنتج المحدد",
+  "add_line": "إضافة صنف",
+  "approved_by_supervisor": "تمت الموافقة من المشرف",
+  "approved_by_inventory": "تمت الموافقة من المخزون",
+  "received_by_salesperson": "تم الاستلام من قبل المندوب",
+  "request_deleted_successfully": "تم حذف الطلب بنجاح",
+  "error_during_approval": "حدث خطأ أثناء الموافقة",
+  "request_marked_as_received": "تم تأكيد استلام الطلب",
+  "clear_filters": "مسح الفلاتر",
+  "days_since_last_purchase": "عدد الأيام منذ آخر عملية شراء",
+  "days": "يوم",
+  "last_visit_since": "آخر زيارة منذ",
+  "salesperson": "مندوب",
+  "supervisor": "مشرف",
+  "warehouse_id_missing": "معرف المستودع غير موجود",
+  "supervisor_id_missing": "معرف المشرف غير موجود",
+  "delete_failed": "فشل الحذف",
+  "supervisor_unload_requests": "طلبات تفريغ المشرف",
+  "my_unload_requests": "طلباتي للتفريغ",
+  "no_unload_requests": "لا توجد طلبات تفريغ",
+  "new_unload_request": "طلب تفريغ جديد",
+  "supervisor_id_not_set": "معرف المشرف غير محدد",
+  "error_fetching_requests": "حدث خطأ أثناء جلب الطلبات",
+  "refill": "إعادة تعبئة",
+  "unload": "تفريغ",
+  "on_hand_inventory": "المخزون المتاح",
+  "no_inventory_data": "لا توجد بيانات مخزون متاحة",
+  "sales_price": "سعر البيع",
+  "total_inventory_value": "إجمالي قيمة المخزون: {value}",
+  "error_fetching_inventory": "خطأ: {error}",
+  "confirm_exit": "تأكيد الخروج",
+  "are_you_sure_exit": "هل أنت متأكد أنك تريد الخروج من التطبيق؟",
+  "exit": "خروج",
+  "approval_request": "طلب موافقة",
+  "leave_request": "طلب إجازة",
+  "attendance_modification": "تعديل الحضور",
+  "official_letter_request": "طلب خطاب رسمي",
+  "overtime_request": "طلب عمل إضافي",
+  "business_trip_request": "طلب رحلة عمل",
+  "flight_booking_request": "طلب حجز طيران",
+  "visa_request": "طلب تأشيرة",
+  "loan_request": "طلب سلفة",
+  "loan_update_request": "تحديث السلفة",
+  "resign_request": "طلب استقالة",
+  "approval": "موافقة",
+  "new_approval_request": "طلب موافقة جديد",
+  "submit_approval": "تقديم طلب الموافقة",
+  "subject": "الموضوع",
+  "reason": "السبب",
+  "attach_file": "إرفاق ملف",
+  "no_file_selected": "لم يتم اختيار أي ملف",
+  "submit_request": "إرسال الطلب",
+  "approval_created_successfully": "تم إنشاء طلب الموافقة بنجاح",
+  "check_in_title": "تسجيل حضور",
+  "city": "المدينة",
+  "location_name": "اسم الموقع",
+  "fetching": "جاري التحميل...",
+  "unknown_city": "مدينة غير معروفة",
+  "location_disabled_msg": "خدمات الموقع معطلة. يرجى تفعيلها.",
+  "permission_denied_msg": "صلاحيات الموقع مرفوضة.",
+  "checkin_success_msg": "تم تسجيل الحضور بنجاح!",
+  "no_location_in_range": "لا يوجد موقع ضمن النطاق",
+  "error_fetching_city": "حدث خطأ أثناء جلب المدينة",
+  "error_fetching_location": "حدث خطأ أثناء جلب اسم الموقع",
+  "enable_gps_msg": "يرجى تفعيل GPS للمتابعة.",
+  "retry": "إعادة المحاولة",
+  "invalid_location_msg": "يجب أن تكون ضمن نطاق موقع معروف لتسجيل الحضور.",
+  "more_details": "تفاصيل إضافية",
+  "selected_category": "نوع الطلب",
+  "select_category": "نوع الطلب",
+  "please_add_order_lines": "يرجى إضافة بند واحد على الأقل للطلب",
+  "creating_order": "جاري إنشاء طلب البيع...",
+  "failed_to_create_order": "فشل في إنشاء طلب البيع",
+  "sales_order_created": "تم إنشاء طلب البيع بنجاح",
+  "delivery_failed": "فشل في تأكيد التسليم",
+  "error_occurred": "حدث خطأ غير متوقع",
+  "warning_cash_payment": "سيتم اعتباره نقدًا في محفظة المندوب",
+  "statement": "كشف الحساب",
+  "from": "من",
+  "to": "إلى",
+  "select": "اختيار",
+  "filter": "كشف حساب",
+  "final_balance": "الرصيد النهائي",
+  "opening_balance": "الرصيد الافتتاحي",
+  "partner": "العميل",
+  "move": "الحركة",
+  "type": "النوع",
+  "ref": "المرجع",
+  "credit": "دائن",
+  "running_balance": "الرصيد الجاري",
+  "loan_details": "تفاصيل القرض",
+  "loan_amount": "مبلغ القرض",
+  "term": "المدة",
+  "months": "شهور",
+  "start_date": "تاريخ البدء",
+  "installments": "أقساط القرض",
+  "installment": "قسط",
+  "installment_amount": "مبلغ القسط",
+  "interest": "الفائدة",
+  "no_loan_data": "لا توجد بيانات قرض متاحة",
+  "error_loading_loan_details": "حدث خطأ أثناء تحميل تفاصيل القرض",
+  "paid_total": "إجمالي المدفوع",
+  "unpaid_total": "إجمالي غير المدفوع",
+  "my_loan_requests": "سلفي",
+  "add_new_loan": "إضافة قرض جديد",
+  "start": "تاريخ البدء",
+  "error_fetching_loans": "حدث خطأ أثناء جلب بيانات القروض",
+  "approval_requests": "طلبات الموافقة",
+  "status": "الحالة",
+  "approval_details": "تفاصيل الطلب",
+  "create_date": "تاريخ الإنشاء",
+  "new": "جديد",
+  "approved": "موافق عليه",
+  "refused": "مرفوض",
+  "new_request": "طلب جديد",
+  "loans": "السلف",
+  "barcode": "باركود",
+  "sales_orders": "طلبات المبيعات",
+  "search_by_customer_or_product": "بحث عن عميل أو منتج",
+  "error_fetching_orders": "حدث خطأ أثناء جلب الطلبات",
+  "no_matching_orders": "لا توجد طلبات مطابقة",
+  "order": "طلب",
+  "All": "الكل",
+  "done": "منجز",
+  "error_with_colon": "خطأ:",
+  "failed_to_fetch_data": "فشل في جلب البيانات",
+  "customer_payments": "مدفوعات العميل",
+  "no_payments_found": "لم يتم العثور على مدفوعات.",
+  "method": "طريقة الدفع",
+  "payment_number": "سداد رقم",
+  "add_payment": "إضافة سداد",
+  "close": "إغلاق",
+  "posted": "تم الترحيل",
+  "error_loading_payments": "حدث خطأ أثناء تحميل المدفوعات",
+  "customer_payment": "سداد العميل",
+  "memo": "ملاحظة",
+  "payment_method": "طريقة الدفع",
+  "save_payment": "حفظ السداد",
+  "print_payment": "طباعة السداد",
+  "share": "مشاركة",
+  "payment_saved": "✅ تم حفظ السداد",
+  "failed_to_save_payment": "❌ فشل في حفظ السداد",
+  "fill_required_fields": "يرجى تعبئة جميع الحقول المطلوبة",
+  "not_available": "غير متوفر",
+  "employee_loan_request": "طلب سلفة موظف",
+  "term_months": "المدة (بالأشهر)",
+  "apply_interest": "تطبيق الفائدة",
+  "interest_type": "نوع الفائدة",
+  "interest_rate": "نسبة الفائدة (%)",
+  "employee_target_comparison": "مقارنة أهداف الموظف",
+  "month": "الشهر",
+  "all": "الكل",
+  "actual": "الفعلي",
+  "collection": "التحصيل",
+  "visit_plan_reports": "تقارير خطط الزيارات",
+  "select_date_range": "اختر نطاق التاريخ",
+  "show_all_visits": "عرض جميع الزيارات",
+  "hide_zero_visits": "إخفاء الزيارات بدون مبيعات",
+  "group_by_day": "تجميع حسب اليوم",
+  "group_by_month": "تجميع حسب الشهر",
+  "showing_only_non_zero_visits": "عرض الزيارات التي تحتوي على مبيعات أو دفعات فقط",
+  "total_payments": "إجمالي الدفعات",
+  "no_visit_reports_found": "لا توجد تقارير زيارات",
+  "weekday": "اليوم",
+  "employee_self_services": "خدمات الموظف",
+  "distance_km": "المسافة (كم)",
+  "sales_value": "قيمة المبيعات",
+  "payments_value": "قيمة الدفعات",
+  "this_payment_term_requires_more_days_than_allowed": "يتطلب هذا الشرط عدد أيام أكثر من المسموح به",
+  "new_leave_request": "طلب إجازة جديد",
+  "leave_type": "نوع الإجازة",
+  "notes": "ملاحظات",
+  "pick_dates": "اختيار التواريخ",
+  "no_date_selected": "لم يتم اختيار نطاق التاريخ",
+  "fill_all_fields": "يرجى تعبئة جميع الحقول المطلوبة",
+  "leave_created": "تم إنشاء الإجازة. المعرف: {id}",
+  "leave_failed": "فشل في إنشاء طلب الإجازة",
+  "leave_error_title": "فشل طلب الإجازة",
+  "ok": "موافق",
+  "warehouse_name": "المستودع",
+  "my_leave_requests": "طلبات الإجازة الخاصة بي",
+  "no_leave_requests": "لم يتم العثور على طلبات إجازة.",
+  "leave": "إجازة",
+  "waiting_approval": "بانتظار الموافقة",
+  "first_approved": "تمت الموافقة الأولى",
+  "confirm_selection": "تأكيد",
+  "no_products_to_show_in": "لا يوجد اصناف في : ",
+  "lot_name": "الدفعه",
+  "view": "عرض",
+  "planogram": "Planogram",
+  "pay_cash": "نقدي",
+  "pay_credit": "آجل",
+  "user_name": "المستخدم",
+  "direct_invoice": "فوترة مياشره",
+  "price_with_tax": "السعر مع الضريبه",
+  "equipments": "المعدات",
+  "maintenance_requests": "طلبات الصيانة",
+  "customer_location_missing": "موقع العميل غير محدد",
+  "please_update_to_continue": "يرجى تحديث الموقع للمتابعة",
+  "previous_day": "اليوم السابق",
+  "next_day": "اليوم التالي",
+  "region_sa": "المنطقة (السعودية)",
+  "national_address_additional_number": "الرقم الإضافي للعنوان الوطني",
+  "vat_attachment": "مرفق ضريبة القيمة المضافة",
+  "ct_attachment": "مرفق السجل التجاري",
+  "national_address_attachment": "مرفق العنوان الوطني",
+  "address": " العنوان ",
+  "pay": " دفع ",
+  "pick_attachment": "اختر مرفقًا",
+  "save": "حفظ",
+  "saved_successfully": "تم الحفظ بنجاح",
+  "save_failed": "فشل الحفظ",
+  "commercial_name": "الاسم التجاري",
+  "municipal_license_attachment": "مرفق الرخصة البلدية",
+  "owner_id_document_attachment": "مرفق هوية المالك",
+  "sort_product": "المنتج",
+  "sort_quantity": "الكمية",
+  "sort_price": "السعر",
+  "sort_subtotal": "الإجمالي",
+  "sort_expiry_soonest": "الانتهاء: الأقرب",
+  "sort_expiry_latest": "الانتهاء: الأبعد",
+  "ascending": "تصاعدي",
+  "descending": "تنازلي",
+  "complete_kyc_ar": "استكمال بيانات اعرف عميلك",
+  "customers_inventory": "مخزون العملاء",
+  "filtered_by_customer": "مفلتر حسب العميل",
+  "no_customer": "(بدون عميل)",
+  "shelf": "الرف",
+  "storage": "المخزن",
+  "shelf_expiration": "تاريخ انتهاء الرف",
+  "storage_expiration": "تاريخ انتهاء المخزن",
+  "branch": "الفرع",
+  "notes1": "ملاحظات 1",
+  "notes2": "ملاحظات 2",
+  "refresh": "تحديث",
+  "clear": "مسح",
+  "saved": "تم الحفظ",
+  "expired_days": "منتهي ({0} يوم)",
+  "near_days": "قريب ({0} يوم)",
+  "invalid_number": "رقم غير صالح",
+  "invalid_date": "تاريخ غير صالح",
+  "no_records_for_customer": "لا توجد سجلات لهذا العميل",
+  "no_records_found": "لا توجد سجلات",
+  "something_went_wrong": "حدث خطأ ما",
+  "try_again": "حاول مرة أخرى",
+  "owner_information": "معلومات المالك",
+  "owner_name": "اسم المالك",
+  "owner_mobile": "جوال المالك",
+  "open_my_inventory": "مخزون العميل",
+  "complete_kyc": "تحديث بيانات العميل",
+  "customer_inventory": "مخزون العميل",
+  "kyc_status": "حالة اكتمال بيانات العميل",
+  "kyc_missing": "غير مكتمل",
+  "vat_number": "الرقم الضريبي",
+  "screen_title": "إنشاء تحويل",
+  "direction": "الاتجاه",
+  "from_my_location": "من موقعي",
+  "to_my_location": "إلى موقعي",
+  "my_location": "موقعي",
+  "select_other_location": "اختر الموقع الآخر",
+  "pick": "اختر",
+  "computed": "المحسوب",
+  "source": "المصدر",
+  "destination": "الوجهة",
+  "header": "الرأس",
+  "select_picking_type": "اختر نوع التحويل",
+  "scheduled_date_optional": "التاريخ المجدول (اختياري)",
+  "note_optional": "ملاحظة (اختياري)",
+  "confirm_now": "تأكيد ",
+  "assign_now": "تخصيص ",
+  "validate_now": "اعتماد ",
+  "products": "المنتجات",
+  "select_product": "اختر منتجًا",
+  "description_optional": "الوصف (اختياري)",
+  "create_transfer": "إنشاء تحويل",
+  "select_location_title": "اختر موقعًا",
+  "prev": "السابق",
+  "next": "التالي",
+  "select_product_title": "اختر منتجًا",
+  "select_picking_type_title": "اختر نوع التحويل",
+  "err_pick_type_and_locations": "اختر النوع وكلا الموقعين.",
+  "err_add_product": "أضف منتجًا واحدًا على الأقل بكمية أكبر من 0",
+  "created": "تم الإنشاء",
+  "TransfersList": "التحويلات المخزنيه",
+  "approval_status": "حالة الاعتماد",
+  "pending_approval": "بإنتظار الاعتماد",
+  "operation_type": "نوع العملية",
+  "change": "تغيير",
+  "locked": "مقفل",
+  "please_select_reason": "⚠️ يرجى إختيار سبب",
+  "transfers_title": "تحويلات المخزون",
+  "search_by_name_origin": "ابحث بالاسم / المرجع",
+  "no_results": "لا توجد تحويلات",
+  "pull_to_refresh": "اسحب للتحديث لإعادة المحاولة",
+  "created_success": "تم الإنشاء",
+  "origin": "المرجع",
+  "scheduled": "المجدول",
+  "done_on": "تاريخ التنفيذ",
+  "load_more": "عرض المزيد",
+  "state_draft": "مسودة",
+  "state_confirmed": "بانتظار",
+  "state_assigned": "جاهز",
+  "state_done": "منفذ",
+  "state_cancel": "ملغي",
+  "expired": "منتهي",
+  "sort": "ترتيب",
+  "expiry_soonest": "الأقرب انتهاءً أولاً",
+  "expiry_latest": "الأبعد انتهاءً أولاً",
+  "hide_zero": "إخفاء الكميات صفر",
+  "show_n_customers": "عرض عدد العملاء",
+  "network_error_try_again": "خطأ في الشبكة، حاول مرة أخرى",
+
+
+
+  "isQuotation": "عرض سعر",
+  "print": "طباعة",
+  "district": "الحي",
+
+  "related": "مرتبط",
+  "building_number": "رقم المبنى",
+
+  "postal_code": "الرمز البريدي",
+
+  "maximum": "maximum",
+  "full_route": "full_route",
+
+
+
+
+  "price_incl_tax_colon": "السعر (شامل الضريبة):",
+  "subtotal_incl_tax_colon": "الإجمالي (شامل الضريبة):",
+  "vat_colon": "ضريبة القيمة المضافة:",
+  "total_colon": "الإجمالي:",
+
+
+
+  "payment_from_sale_detail": "الدفع",
+  "returns_from_sale_detail": "المرتجع",
+  "sar": "sar",
+  "original": "الأصلي",
+  "show": "عرض",
+  "discount_percent": "نسبة الخصم %",
+  "unit_after": "الوحدة (بعد)",
+  "subtotal_excl_vat": "الإجمالي الفرعي (بدون ضريبة):",
+  "total_incl_vat": "الإجمالي (شامل الضريبة):",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "unnamed_product": "منتج بدون اسم",
+
+
+  "decrease": "إنقاص",
+  "increase": "زيادة",
+  "remove": "حذف",
+
+
+  "warning": "تحذير",
+  "show_unavailable": "اصناف غير متاحه",
+
+
+
+  "refill_limit_reached": "قيمة طلب إعادة التعبئة تتجاوز حد المخزون المتاح لك.",
+  "available": "المتاح",
+  "Database": "قاعدة البيانات",
+
+  "failed_to_create_request": "فشل إنشاء الطلب",
+
+
+
+
+
+
+
+
+
+
+  "sales_orders_lines": "بنود طلبات المبيعات",
+  "expand_all": "توسيع الكل",
+  "collapse_all": "طيّ الكل",
+
+
+  "return_items": "إرجاع الأصناف",
+  "select_all": "تحديد الكل",
+  "fill_max": "الحد الأقصى",
+  "sold": "الكمية المباعة",
+  "unit": "سعر الوحدة",
+  "qty_to_return": "كمية الإرجاع",
+  "tax": "الضريبة",
+  "return": "إرجاع",
+  "returns": "المرتجعات",
+  "out_of_stock": "لايوجد مخزون",
+  "saving": "جاري الحفظ",
+
+  "select_at_least_one": "يرجى تحديد سطر واحد على الأقل",
+  "return_created": "تم إنشاء الإرجاع",
+  "return_failed_code": "فشل الإرجاع: HTTP {{code}}",
+  "return_error_msg": "خطأ في الإرجاع: {{msg}}",
+
+  "arabic_name": "الاسم العربي",
+  "vat_must_be_15_digits": "يجب ان يكون 15 حرف",
+
+
+
+
+
+
+
+  "no_lines": "لا توجد بنود",
+  "table_product": "المنتج",
+  "table_qty": "الكمية",
+  "table_original_unit": "السعر الأصلي",
+  "table_discount_pct": "٪ الخصم",
+  "table_unit_after": "السعر بعد الخصم",
+  "table_subtotal": "الإجمالي الفرعي",
+  "table_vat": "ضريبة القيمة المضافة",
+  "table_total_incl_vat": "الإجمالي (شامل الضريبة)",
+  "summary_subtotal_excl_vat": "الإجمالي الفرعي (غير شامل الضريبة)",
+  "summary_vat": "الضريبة",
+  "summary_total_incl_vat": "الإجمالي (شامل الضريبة)",
+  "actions_return_items": "إرجاع أصناف",
+  "actions_paid": "مدفوع",
+  "actions_processing": "جارٍ المعالجة...",
+  "actions_pay_amount": "ادفع",
+
+
+
+
+
+
+
+
+
+  "credit_note": "إشعار دائن",
+  "return_details": "تفاصيل الإرجاع",
+  "export_pdf": "تصدير إلى PDF",
+  "no_data": "لا توجد بيانات",
+
+  "account": "الحساب",
+  "label": "الوصف",
+
+
+
+
+  "reference": "المرجع",
+  "invoice_date": "تاريخ الفاتورة",
+  "currency": "العملة",
+
+
+
+
+
+
+  "payment_state": "حالة السداد",
+
+
+  "paid": "مدفوع",
+  "partial": "مدفوع جزئياً",
+  "in_payment": "قيد السداد",
+  "not_paid": "غير مدفوع",
+
+  "preview": "معاينة",
+  "open_pdf": "فتح PDF",
+  "print_pdf": "طباعة PDF",
+  "share_pdf": "مشاركة PDF",
+
+
+
+
+
+
+
+
+
+
+  "processing_delivery": "جاري إنشاء الشحنة...",
+  "delivery_created_emoji": "✅ تم إنشاء الشحنة",
+  "creating_invoice": "جاري إنشاء الفاتورة...",
+  "invoice_created_emoji": "✅ تم إنشاء الفاتورة",
+  "invoice_failed": "فشل إنشاء الفاتورة",
+  "confirming_quotation": "جاري تأكيد العرض...",
+  "quotation_confirmed_emoji": "✅ تم تأكيد أمر البيع",
+  "confirm_failed": "فشل التأكيد",
+  "select_paper_size": "اختر حجم الورق",
+  "roll_80": "رول 80",
+  "a4": "A4",
+  "roll_57": "رول 57",
+  "share_invoice": "مشاركة الفاتورة",
+  "partially_paid": "مدفوع جزئياً",
+  "invoiced": "مفوتر",
+  "partially_invoiced": "مفوتر جزئياً",
+  "not_invoiced": "غير مفوتر",
+  "delivered": "تم التسليم",
+  "partially_delivered": "تم التسليم جزئياً",
+  "not_delivered": "غير مسلّم",
+  "deliver": "تسليم",
+  "order_info": "معلومات الطلب",
+  "amounts_invoicing": "المبالغ والفوترة",
+  "dates_delivery": "التواريخ والتسليم",
+  "order_lines": "بنود الطلب",
+  "picking_policy": "سياسة التحضير",
+  "country": "الدولة",
+  "currency_rate": "سعر الصرف",
+  "price_includes_tax": "الأسعار تشمل الضريبة",
+  "amount_untaxed": "المبلغ (بدون ضريبة)",
+  "amount_tax": "الضريبة",
+  "total_amount": "إجمالي المبلغ",
+  "to_invoice": "للفوترة",
+  "paid_amount": "المدفوع",
+  "unpaid": "غير مدفوع",
+  "invoice_status": "حالة الفاتورة",
+  "to_invoice_lines": "بنود مطلوبة للفوترة",
+  "order_date": "تاريخ الطلب",
+  "validity_date": "تاريخ الصلاحية",
+  "expected_delivery": "التسليم المتوقع",
+  "qty_to_deliver_sum": "كمية للتسليم (إجمالي)",
+  "refunded": "مُسترجع",
+  "credit_note_created": "تم إنشاء إشعار دائن",
+  "credit_note_failed": "فشل إنشاء الإشعار الدائن",
+  "not_allowed_change_date": "غير مسموح لك بتغيير التاريخ",
+
+
+
+
+
+  "changes": "التغييرات",
+  "no_changes": "لا توجد تغييرات حتى الآن",
+
+  "approved_by_coach": "",
+  "pending_coach": "...",
+  "kyc_complete": "اكتمل التحقق من الهوية",
+
+
+  "error_details": "تفاصيل الخطأ",
+  "request_timed_out": "انتهت مهلة الطلب.",
+  "bad_response_format": "صيغة الاستجابة غير متوقعة.",
+  "server_unreachable": "الخادم غير متاح.",
+
+  "last_edit_with_colon": "آخر تعديل: ",
+
+
+  "copy": "نسخ",
+  "copied_to_clipboard": "تم النسخ إلى الحافظة",
+  "call_not_supported": "الاتصال غير مدعوم على هذا الجهاز",
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "visit_plan": "خطة الزيارة",
+  "visit_plans": "خطط الزيارة",
+  "employee_with_colon": "الموظف: ",
+  "actual_employee_with_colon": "الموظف الفعلي: ",
+  "orders_total_sar": "إجمالي الطلبات: ",
+  "payments_total_sar": "المدفوعات: ",
+  "success_with_colon": "النجاح: ",
+  "expected_distance_km_with_colon": "المسافة (كم): ",
+  "allowed_today": "مسموح اليوم",
+  "out_of_window": "خارج الفترة",
+  "confirmed": "مؤكد",
+  "orders_with_colon": "الطلبات: ",
+  "payments_with_colon": "المدفوعات: ",
+  "images_with_colon": "الصور: ",
+  "time_with_colon": "الوقت: ",
+  "open_map": "فتح الخريطة",
+  "open_customer": "فتح العميل",
+  "kyc_ok": "اعرف عميلك مكتمل",
+  "kyc_missing_with_colon": "الناقص: ",
+
+  "edit_limits": "تعديل الحدود",
+  "max_cash_limit": "حد النقد الأعلى",
+  "max_customer_credit_limit": "حد مديونية العملاء",
+  "max_cash_limit_with_colon": "حد النقد: ",
+  "stock_value_limit_with_colon": "حد المخزون: ",
+  "max_customer_credit_limit_with_colon": "حد مديونية العملاء: ",
+  "enter_valid_number": "أدخل رقمًا صحيحًا",
+  "must_be_non_negative": "يجب أن يكون غير سالب",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "my_team": "فريقي",
+  "show_n_records": "عرض",
+
+  "job_with_colon": "الوظيفة: ",
+  "dept_with_colon": "القسم: ",
+  "manager_with_colon": "المدير: ",
+  "coach_with_colon": "المدرب: ",
+
+
+
+
+  "request_updated_successfully": "تم تحديث الطلب بنجاح",
+
+
+  "refill_slash_unload": "تعبئة / تفريغ",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "assets": "الأصول",
+  "search_assets_hint": "ابحث بالاسم/رقم الأصل/الرقم التسلسلي",
+  "empty_assets": "لا توجد أصول",
+
+  "create_asset": "إضافة أصل",
+  "edit_asset": "تعديل أصل",
+  "asset_name": "اسم الأصل",
+  "fixed_asset_number": "رقم الأصل",
+  "serial_number": "الرقم التسلسلي",
+
+  "brand_id": "الماركة (رقم)",
+  "model_id": "الموديل (رقم)",
+  "location_id": "الموقع (رقم)",
+  "cost_center_id": "مركز التكلفة (رقم)",
+  "depr_policy_id": "سياسة الإهلاك (رقم)",
+  "service_life_years": "العمر الافتراضي (سنوات)",
+
+  "value": "القيمة",
+  "account_asset_id": "حساب الأصل",
+  "account_depreciation_id": "حساب مجمع الإهلاك",
+  "account_depreciation_expense_id": "حساب مصروف الإهلاك",
+  "journal_id": "اليومية",
+  "more_options": "خيارات إضافية",
+
+  "create": "إضافة",
+  "asset_description": "وصف الاصل",
+  "pending_uploads": "التحميلات المعلقة",
+  "created_ok": "تمت الاضافة",
+  "capture_all": "التقاط ٤ صور",
+  "load_failed": "فشل التحميل:",
+  "saved_success": "تم الحفظ بنجاح",
+  "asset": "الأصل",
+  "filters": "فلتر",
+
+  "scan_qr": "Scan QR",
+
+  "save_and_add_new": "حفظ وإضافة جديد",
+  "image_main": "الصورة الرئيسية",
+  "camera": "الكاميرا",
+  "image_2": "الصورة ٢",
+  "image_3": "الصورة ٣",
+  "image_4": "الصورة ٤",
+  "capture_next": "التقاط التالي",
+
+  "please_fill_mandatory_accounts": "يرجى اختيار جميع الحقول المحاسبية الإلزامية ودفتر اليومية",
+  "check_required_fields": "الرجاء التحقق من الحقول المطلوبة أو الصلاحيات",
+
+
+  "refresh_lists": "تحديث القوائم",
+  "lists_refreshed": "تم تحديث القوائم",
+  "queued_for_upload": "تمت إضافته في قائمة الرفع",
+  "saved_ok": "تم الحفظ",
+
+
+  "you_are_checked_out": "أنت خارج النطاق",
+  "distance_to_zone": "المسافة إلى المنطقة",
+  "allowed_radius": "نصف القطر المسموح",
+  "checkin_not_allowed_here": "غير مسموح بالتسجيل هنا",
+  "BrandListScreen": "قائمة العلامات التجارية",
+  "empty": "لا توجد بيانات",
+
+
+  "manufacturer_id": "المُصنّع",
+  "color1_id": "اللون الأساسي",
+  "color2_id": "اللون الثانوي",
+  "owning_entity_id": "الجهة المالكة",
+  "asset_status_id": "حالة الأصل",
+  "responsible_department_id": "القسم المسؤول",
+  "acquisition_method_id": "طريقة الاقتناء",
+
+  "fixed_asset_number_mof": "رقم الأصل الثابت (المالية)",
+  "responsible_person_id_code": "رمز هوية الشخص المسؤول",
+  "responsible_person_national_address": "العنوان الوطني للشخص المسؤول",
+  "opening_value": "القيمة الافتتاحية",
+  "physical_inventory_date": "تاريخ الجرد الفعلي",
+  "not_set": "غير محدد",
+  "uom_id": "وحدة القياس",
+
+
+  "basic_information": "المعلومات الأساسية",
+  "classification": "التصنيف",
+  "ownership_and_status": "الملكية والحالة",
+  "colors_and_mof": "الألوان وMOF",
+  "accounting": "الحسابات",
+
+
+
+  "asset_code": "رمز الأصل",
+  "responsible_person_id": "الشخص المسؤول",
+  "show_all_fields": "عرض جميع الحقول",
+  "basic_fields": "الحقول الأساسية",
+  "asset_number": "رقم الأصل",
+  "asset_type_id": "نوع الأصل"
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
